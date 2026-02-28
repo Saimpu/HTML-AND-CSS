@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+        
+        .container {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            background: #111;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .container::before {
+            content: "";
+            position: absolute;
+            width: 150%;
+            height: 150%;
+            background: conic-gradient( #ff0057, #fffd44, #00ff87, #00c3ff, #ff00c3, #ff0057);
+            animation: rotate 4s linear infinite;
+            z-index: -1;
+        }
+        /* .container::after {
+            content: "";
+            position: absolute;
+            width: 92%;
+            height: 92%;
+            background: #111;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        @keyframes rotate {
+            0% {
+                transform: rotate(0turn);
+            }
+            100% {
+                transform: rotate(1turn);
+            }
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+
+    </div>
+
+</body>
+
+</html>

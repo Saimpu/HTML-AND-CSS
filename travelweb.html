@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Calibri, sans-serif;
+        }
+        .image{
+            width: 100%;
+            height: 100vh;
+            position: relative;
+           
+        }
+        .image img{
+            width: 100%;
+            height: 100vh;
+           object-fit: cover;
+        }
+        .overlay{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(0,0,0,0.5);
+            color: #fff;
+           
+
+
+
+           
+        }
+        .second{
+            width:100%;
+            height: 100px;
+            display: flex;
+            justify-content: space-between;
+           
+           
+
+        }
+        .smil{
+            transform: translateX(-35px);
+            padding-left: 170px;
+            padding-top: 0px;
+            color: chocolate;
+            font-size: 40px;
+        }
+        nav{
+             /* transform: translateX(-100px); */
+             padding-top: 10px;
+             
+           
+
+        }
+        a{
+               
+            text-decoration: none;
+            color: #fff;
+            font-size: 20px;
+            font-weight: 800;
+           
+        
+
+           
+           
+            padding-left: 60px;
+        }
+       
+       button{
+        width: 150px;
+        height: 20px;
+        border:1px solid orange;
+        margin-top: 10px; 
+        background-color: transparent;
+        color: #fff;
+       }
+       .forth{
+        display: flex ;
+        margin-right: 5px;
+
+
+       }
+       input{
+        width: 200px;
+        height: 40px;
+        flex: 1;
+        border: 1px solid orange;
+        border-bottom-left-radius: 5px;
+        border-top-left-radius: 5px;
+        background: transparent;
+        color: #fff;
+        margin-top: 10px;
+        padding: 10px;
+       }
+       .Search{
+        
+        width: 100px;
+        height: 40px;
+        border-bottom-right-radius: 5px;
+        border-top-right-radius: 5px;
+        background:orange;
+        color: #fff;
+        
+         
+        }
+        .third{
+            position: absolute;
+            top: 40%;
+            left: 35%;
+            text-align: center;
+        }
+       .font{
+        font-size: 75px;
+        color: chocolate;
+       }
+      .watch{
+        border-radius: 5px;
+      }
+      .learn{
+        border-radius: 5px;
+      }
+
+
+    </style>
+</head>
+<body>
+    <div class="first">
+        <div class="image">
+            <img src="photo4.jpeg" alt="">
+
+        </div>
+        <div class="overlay">
+         <div class="second">
+            <h1 class="smil">SMILEY</h1>
+            <nav>
+             <a href="#" >HOME</a>
+             <a href="#"  >ABOUT</a>
+             <a href="#">EVENT</a>
+             <a href="#">VLOGS</a>
+             <a href="#">CONTACT</a>
+ 
+            </nav>
+            <div class="forth">
+                <input type="search" placeholder="Write Here...............">
+                <button class="Search">Search</button>
+            </div>
+           
+         </div>
+       
+
+         <div class="third">
+            <h1 class="font">TRAVAL 4EVR</h1>
+            <button class="watch">WATCH VIDEO</button>
+            <button class="learn">LEARN MORE</button>
+
+         </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>

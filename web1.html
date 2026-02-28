@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        
+        .main {
+            background: url('web1.jpg') no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            width:100% ;
+            height: 100vh;
+            position: relative;
+        }
+        
+        .image img {
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+        }
+        
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+        
+        .first {
+            display: flex;
+            justify-content: space-around;
+        }
+        
+        a {
+          
+            padding: 20px;
+            text-decoration: none;
+            color: #fff;
+            font-size: 20px;
+            font-weight: 40px;
+            border-radius: 6px;
+        }
+        
+        select {
+            transform: translateX(-100px);
+            border-radius: 10px;
+            background: transparent;
+            color: #fff;
+            padding: 10px;
+        }
+        
+        option {
+            color: black;
+        }
+        
+        .second {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .first {
+            margin: 10px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+        .first h1{
+            transform: translate(-5px,-10px);
+            color: #fff;
+        }
+        .first select{
+            transform: translate(10px,-10px);
+        }
+        select{
+            font-size: 17px;
+            font-weight: 800px;
+            color:#fff;
+        }
+        .pra {
+            font-size: 50px;
+            color: ;
+        }
+        
+        .hh1 {
+            font-size: 60px;
+            color: #fff;
+        }
+        
+        .third {
+            transform: translateX(12px);
+        }
+        
+        button {
+            width: 150px;
+            background-color: transparent;
+            color: #fff;
+            border: 1px solid #fff;
+            border-radius: 10px ;
+            box-shadow: 0 0 10px #fff;
+            padding: 10px;
+        }
+        .third button:hover{
+            box-shadow: 0 0 10px black;
+        }
+        .home {
+            background-color: #fff;
+            color: black;
+        }
+        
+        nav a:hover {
+            background-color: #fff;
+            color: black;
+            height: ;
+        }
+        
+        .material-icons {
+            transform: translateY(5px);
+        }
+ h1 {
+    font-size: 120px;
+    text-align: center;
+    color: rgba(255, 255, 255, .4);
+    }
+    h2 {
+    font-size: 32px;
+    color: #555;
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin: 20px 0 10px;
+}
+.parallax-2 {
+    background: url('web3.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width:100% ;
+    height: 80vh;
+}
+
+.parallax-3 {
+    background: url('web33.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width:100% ;
+    height: 80vh;
+}
+
+.parallax-inner {
+    padding: 10% 0;
+}
+
+h2 {
+    font-size: 32px;
+    color: #555;
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin: 20px 0 10px;
+}
+
+p {
+    font-size: 16px;
+    color: #555;
+    text-align: justify;
+    line-height: 30px;
+    margin: 0 50px 40px;
+}
+
+p:nth-of-type(2),
+p:nth-of-type(3) {
+    margin: 40px 50px;
+}
+
+    </style>
+</head>
+
+<body>
+    <section class="main">
+       
+        <section class="overlay">
+
+            <div class="first">
+                <h1 class="pra">PraRoz</h1>
+                <nav>
+                    <a href="#" class="home"><span class="material-icons"></span> Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Dessert</a>
+                    <a href="#">Appetizer</a>
+                    <a href="#">Pasta</a>
+                    <a href="#">Salad</a>
+                    <a href="#">Burger</a>
+                    <a href="#">Pizza</a>
+
+                </nav>
+                <select name="More Recipes" id="">
+                <option value="Sambar Rice">Sambar Rice</option>
+                <option value="idly">idly</option>
+                <option value="chapathi">chapathi</option>
+                <option value="parota">parotta</option>
+                </select>
+
+
+            </div>
+
+            <div class="second">
+                <h1 class="hh1">HOME REPICES</h1>
+                <div class="third">
+                    <button>WATCH VIDEOS</button>
+                    <button>BASIC SKILLS</button>
+                    <button>LEARN MORE</button>
+
+                </div>
+            </div>
+           
+
+        </section>
+
+    </section>
+    <h2>Home Food Importance </h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis minima fuga debitis quasi eius aliquid
+        sapiente? Cumque blanditiis quibusdam, ex totam aliquam provident alias culpa, sit illo, eum doloribus
+        doloremque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi reprehenderit voluptatum
+        aperiam pariatur numquam praesentium recusandae, ipsa at iusto eveniet, distinctio sunt dolore nemo veniam
+        maiores vitae deserunt cum ducimus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis
+        minima fuga debitis quasi eius aliquid
+        sapiente? Cumque blanditiis quibusdam, ex totam aliquam provident alias culpa, sit illo, eum doloribus
+        doloremque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi reprehenderit voluptatum
+        aperiam pariatur numquam praesentium recusandae, ipsa at iusto eveniet, distinctio sunt dolore nemo veniam
+        maiores vitae deserunt cum ducimus.</p>
+        <section class="parallax-2">
+            <div class="parallax-inner">
+                <h1>Parallax Effect</h1>
+            </div>
+        </section>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis minima fuga debitis quasi eius aliquid
+            sapiente? Cumque blanditiis quibusdam, ex totam aliquam provident alias culpa, sit illo, eum doloribus
+            doloremque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi reprehenderit voluptatum
+            aperiam pariatur numquam praesentium recusandae, ipsa at iusto eveniet, distinctio sunt dolore nemo veniam
+            maiores vitae deserunt cum ducimus.</p>
+        <section class="parallax-3">
+            <div class="parallax-inner">
+                <h1>Scroll Up</h1>
+            </div>
+        </section>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis minima fuga debitis quasi eius aliquid
+            sapiente? Cumque blanditiis quibusdam, ex totam aliquam provident alias culpa, sit illo, eum doloribus
+            doloremque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi reprehenderit voluptatum
+            aperiam pariatur numquam praesentium recusandae, ipsa at iusto eveniet, distinctio sunt dolore nemo veniam
+            maiores vitae deserunt cum ducimus.</p>
+    </section>
+
+</body>
+
+</html>

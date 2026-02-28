@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:  Calibri,  sans-serif;
+        }
+        body{
+            position: relative;
+            width: 100%;
+            height: 100vh;
+          
+          
+        }
+
+        .image img{
+           
+            width:100% ;
+            height: 100vh;
+            object-fit: cover;
+            margin-bottom: 0%;
+         
+
+        }
+        .overlay{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width:100% ;
+            height: 100vh;
+            background-color: rgba(0,0,0,0.5);
+           
+        }
+        .phone{
+           display: flex;
+           justify-content:space-between;
+
+        }
+        .logo h2{
+            padding-top: 22px;
+            padding-left: 60px;
+            color: #fff;
+        }
+        nav{
+            padding-top: 22px;
+        }
+        nav a{
+            color: whitesmoke;
+            text-decoration: none;
+            padding: 50px;
+           
+        }
+        .second{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            color: #fff;
+            text-align: center;
+        }
+        h1{
+            font-size: 80px;
+
+        }
+        p{
+            padding-bottom: 20px;
+        }
+        button{
+            width: 250px;
+            height: 60px;
+            background-color:transparent;
+            color: #fff;
+            border: 1px solid orange ;
+            border-radius: 50px;
+           
+            
+        }
+        footer{
+            display: flex;
+            justify-content: space-around;
+            background-color: gray;
+            margin-top: 0px;
+
+        }
+        li{
+
+            text-decoration: none;
+            font-weight: 200;
+        }
+        h3{
+            font-size: 30px;
+            font-weight: 500;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="first">
+        <div class="image">
+            <img src="pixel.webp" alt="">
+
+        </div>
+        <div class="overlay">
+            <div class="phone">
+                <header class="logo">
+                    <h2>my logo</h2>
+                </header>
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">About us</a>
+                    <a href="#">Contacts</a>
+                    <a href="#">Sign Up</a>
+                </nav>
+            </div>
+            <div class="second">
+                <h1>Design Your Website</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore consectetur quia laudantium vel et aperiam doloribus unde harum est doloremque?</p>
+                <button>More</button>
+                <button>Subscribe</button>
+            </div>
+           
+
+        </div>
+    </div>
+  
+</body>
+</html>

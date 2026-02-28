@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Starter (CSS Only)</title>
+  <!-- <link rel="stylesheet" href="style.css" /> -->
+   <style>
+    /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #111;
+  color: white;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* Hamburger */
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+.btn {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #111;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Content */
+.content {
+  display: flex;
+  gap: 1rem;
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  flex: 1;
+  padding: 2rem;
+  background: #eaeaea;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #111;
+  color: white;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #111;
+    flex-direction: column;
+    width: 200px;
+    display: none;
+    padding: 1rem;
+  }
+
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked + .menu-icon + .nav {
+    display: flex;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+}
+
+   </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">MySite</div>
+
+    <!-- Hidden checkbox -->
+    <input type="checkbox" id="menu-toggle" />
+
+    <!-- Hamburger icon -->
+    <label for="menu-toggle" class="menu-icon">☰</label>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Responsive Website</h1>
+    <p>Built with pure HTML & CSS</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <!-- Content -->
+  <section class="content">
+    <div class="card">Card One</div>
+    <div class="card">Card Two</div>
+    <div class="card">Card Three</div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © 2026 MySite
+  </footer>
+
+</body>
+</html>

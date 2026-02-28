@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variables</title>
+    <style>
+        :root{       /* global ?declaration */
+            --primary--color:rgb(120,156,79);
+
+        }
+        p{
+           
+            background: var(--primary--color);
+        }
+
+        h5{
+            --primary--font:100%;
+            font-size:var(--primary--font);
+            background: var(--primary--color);
+        }
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Beatae, distinctio.</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis, reiciendis.</p>
+</body>
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    
+    .head {
+        width: 100%;
+        height: 100vh;
+        background-image: url(web3.jpg);
+        background-position: center;
+        background-size: cover;
+        /* text-align: center; */
+        color: #fff;
+        position: relative;
+    }
+    
+    header {
+        width: 100%;
+        height: 100vh;
+        background-color: rgb(0, 0, 0, 0.6);
+    }
+    
+    .content {
+        position: absolute;
+        top: 60%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+    }
+    
+    .content h5 {
+        font-size: 4vmin;
+    }
+    
+    .content h1 {
+        margin-bottom: 10px;
+        font-size: 45px;
+    }
+    
+    .line {
+        width: 120px;
+        height: 6px;
+        border-radius: 3px;
+        transform: translateX(175px);
+        background-color: crimson;
+        margin-bottom: 50px;
+    }
+    
+    .content button {
+        padding: 10px;
+        width: 130px;
+        border-radius: 20px;
+        background-color: #fc036b;
+        color: #fff;
+        border: none;
+    }
+    
+    .content button:hover {
+        background-color: #fff;
+        color: black;
+        box-shadow: 0 0 10px #fff;
+    }
+    
+    .nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 30px;
+        padding-right: 30px;
+    }
+    
+    nav a {
+        text-decoration: none;
+        padding-left: 20px;
+        padding-right: 30px;
+        color: #fff;
+    }
+    
+    nav a:hover {
+        font-size: 30px;
+    }
+    
+    button a {
+        color: #fff;
+    }
+    
+    nav button {
+        background-color: #fc036b;
+        border-radius: 20px;
+        width: 120px;
+        height: 35px;
+        padding: 10px;
+        border: none;
+    }
+    
+    nav button:hover {
+        background-color: #fff;
+        color: black;
+        box-shadow: 0 0 10px #fff;
+    }
+    
+    .events {
+        text-align: center;
+        margin-top: 50px;
+        width: 100%;
+        height: 100vh;
+    }
+    
+    .events h1 {
+        /* margin: 40px; */
+        position: relative;
+    }
+    
+    .image {
+        display: inline-flex;
+        margin-top: 50px;
+    }
+    
+    figure img {
+        width: 550px;
+        height: 350px;
+    }
+    
+    figure {
+        margin-right: 50px;
+        width: 600px;
+        height: 450px;
+    }
+    
+    figure figcaption {
+        font-size: 25px;
+        font-weight: 50px;
+        margin-top: 0px;
+        margin: 20px;
+    }
+    
+    figure p {
+        margin-bottom: 10px;
+    }
+    
+    figure button {
+        width: 120px;
+        height: 35px;
+        border-radius: 20px;
+        padding: 10px;
+        background-color: #fc036b;
+        color: #fff;
+        border: none;
+    }
+    
+    figure button:hover {
+        background-color: #fff;
+        color: black;
+        box-shadow: 0 0 10px black;
+    }
+    
+    figure img:hover {
+        width: 590px;
+        height: 390px;
+    }
+    
+    .line2 {
+        position: absolute;
+        width: 120px;
+        height: 6px;
+        border-radius: 3px;
+        background-color: crimson;
+        left: 45%;
+    }
+    
+    .explore {
+        width: 100%;
+        height: 100vh;
+        background-image: url(web33.jpg);
+        background-position: bottom;
+        background-size: cover;
+        margin-top: 50px;
+    }
+    
+    .world {
+        width: 100%;
+        height: 100vh;
+        background-color: rgb(0, 0, 0, 0.6);
+        color: #fff;
+        position: relative;
+    }
+    
+    .charan {
+        position: relative;
+        width: 600px;
+        height: 400px;
+        top: 35%;
+        left: 20%;
+    }
+    
+    .charan p {
+        margin-bottom: 20px;
+    }
+    
+    .line3 {
+        width: 120px;
+        height: 6px;
+        border-radius: 3px;
+        background-color: crimson;
+        margin-bottom: 50px;
+        transform: translateX(100px);
+    }
+    
+    .charan button {
+        width: 120px;
+        height: 35px;
+        border-radius: 20px;
+        padding: 10px;
+        background-color: #fc036b;
+        color: #fff;
+        border: none;
+    }
+    
+    .charan button:hover {
+        background-color: #ffffff;
+        color: rgb(0, 0, 0);
+        box-shadow: 0 0 10px #fff;
+    }
+    
+    .side h1 {
+        width: 250px;
+        font-size: 35px;
+    }
+    
+    .side {
+        width: 450px;
+        height: 400px;
+        transform: translate();
+    }
+    
+    .side p {
+        margin-bottom: 20px;
+    }
+    
+    .line3 {
+        width: 120px;
+        height: 6px;
+        border-radius: 3px;
+        background-color: crimson;
+        margin-bottom: 20px;
+        transform: translateX(-1px);
+    }
+    
+    .side button {
+        width: 120px;
+        height: 35px;
+        border-radius: 20px;
+        padding: 10px;
+        background-color: #fc036b;
+        color: #fff;
+        border: none;
+    }
+    
+    .side button:hover {
+        background-color: #fff;
+        color: black;
+        box-shadow: 0 0 10px black;
+    }
+    
+     .tours{
+        width: 95%;
+        height: 100vh;
+        margin: 15px;
+        display: flex;
+        position: relative;
+     }
+     .tours .four img{
+        width: 300px;
+        height: 250px;
+        margin: 20px;
+        
+
+        
+     }
+     .one{
+        border-top-left-radius: 10px;
+     }
+     .two{
+        border-top-right-radius: 10px;
+     }
+     .three{
+        border-bottom-left-radius: 10px;
+     }
+     .four1{
+        border-bottom-right-radius: 10px;
+     }
+     .four img:hover{
+        width: 310px;
+        height:265px ;
+        transition:width 0.5ms ;
+        transition: height 0.5ms;
+
+     }
+    .four{
+        width: 700px;
+        height: 600px;
+        position: absolute;
+        top: 15%;
+        left: 45%;
+        
+        
+    }
+    .side{
+        position: absolute;
+        top: 25%;
+        left:10% ;
+
+    }
+    
+    footer {
+        text-align: center;
+        background-color: rgb(80, 72, 72);
+        color: #000000;
+    }
+</style>
+
+<body>
+    <div class="head">
+        <header>
+
+            <div class="content">
+
+                <h5>Explore The Colorful World</h5>
+                <div class="line"></div>
+                <h1>A WONDERFUL GIFT</h2>
+                    <button>Learn More</button>
+            </div>
+            <div class="nav">
+                <h1>ADVENTURE</h1>
+                <nav>
+                    <a href="#" style="color: #fc036b;">Home</a>
+                    <a href="#">Tour</a>
+                    <a href="#">Explore</a>
+                    <a href="#">About</a>
+                    <button>CONNECT</button>
+                </nav>
+            </div>
+        </header>
+    </div>
+    <div class="events">
+        <h1>UPCOMING EVENTS</h1>
+        <div class="line2"></div>
+        <div class="image">
+            <figure>
+                <img src="web31.jpg" alt="">
+                <figcaption>Everest Camp Trek</figcaption>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, fugiat eum. </p>
+                <button>Learn More</button>
+            </figure>
+            <figure>
+                <img src="web32.jpg" alt="">
+                <figcaption>Walking Holidays</figcaption>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, fugiat eum. </p>
+                <button>Learn More</button>
+            </figure>
+
+        </div>
+    </div>
+    <div class="explore">
+        <div class="world">
+            <div class="charan">
+                <h1>EXPLORE THE WORLD </h1>
+                <div class="line3"></div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto sunt eos sed perferendis eum quidem veritatis ut ex aspernatur. Soluta impedit aliquam expedita voluptatem vitae</p>
+                <button>Learn More</button>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="tours">
+        <div class="side">
+            <h1>UPCOMING TOURS & DESTINATION</h1>
+            <div class="line3"></div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore dignissimos maiores numquam minima earum modi ipsam eos, nobis animi enim ullam vitae iste harum, in corporis ea error quam quae.
+            </p>
+            <button>Learn More</button>
+
+        </div>
+        <div class="four">
+            <img src="web34.jpg" class="one" alt="" >
+            <img src="web35.jpg" class="two">
+
+            <img src="web36.jpg" alt="" class="three" >
+            <img src="web37.jpg" alt="" class="four1">
+        </div>
+
+    </div>
+    <footer>
+        <span><b>Created by @Karthik Saimpu</b></span>
+        <br>
+        <span><b>Our Email is karthisaimpu8@gmail.com</b></span>
+        <br>
+        <span><b>Our Location is @VISHNU INSTITUTE OF TECHNOLOGY,BHIMAVARAM,ANDHRAPRADESHS </b></span>
+
+
+
+
+    </footer>
+
+
+</body>
+
+</html>

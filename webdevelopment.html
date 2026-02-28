@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* font-family:  Calibri,sans-serif; */
+        }
+        
+        body {
+            width: 100%;
+            height: 100vh;
+        }
+        
+        .first {
+            width: 100%;
+            height: 100vh;
+            /* position: relative; */
+            position: static;
+        }
+        
+        .first img {
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+        }
+        
+        .second {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #fff;
+        }
+        
+        .third {
+            width: 100%;
+            height: 60px;
+            background-color: black;
+            font-weight: 30px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        
+        nav {
+            color: #fff;
+        }
+        
+        nav a:hover {
+            background-color: #fff;
+            color: black;
+        }
+        
+        nav a {
+            height: 50px;
+            text-decoration: none;
+            padding-left: 30px;
+            padding-right: 30px;
+            font-size: 15px;
+            font-weight: 20px;
+            color: #fff;
+            padding-top: 25px;
+            padding-bottom: 20px;
+            border-radius: 10px;
+        }
+        
+        .hhh {
+            color: orange;
+            font-size: 40px;
+        }
+        
+        .search {
+            width: 350px;
+            height: 40px;
+            display: flex;
+            color: #fff;
+        }
+        
+        .search input {
+            height: 40px;
+            width: 250px;
+            flex: 1;
+            padding: 10px;
+            font-weight: 30px;
+            border: 1px solid orange;
+            /* border-radius: 5px; */
+            border-bottom-left-radius: 5px;
+            border-top-left-radius: 5px;
+            background-color: black;
+            color: #fff;
+        }
+        
+        .html {
+            height: 40px;
+            width: 99px;
+            border: none;
+            border-bottom-right-radius: 5px;
+            border-top-right-radius: 5px;
+            padding-right: 0;
+            background-color: orange;
+        }
+        
+        .html:hover {
+            color: #fff;
+            box-shadow: 0 0 10px;
+        }
+        
+        .content {
+            position: absolute;
+            top: 25%;
+            left: 30px;
+        }
+        
+        .id {
+            font-size: 25px;
+            font-weight: 10px;
+        }
+        
+        .id2 {
+            color: orange;
+        }
+        
+        .para {
+            padding-bottom: 20px;
+        }
+        
+        .join {
+            width: 120px;
+            height: 30px;
+            background-color: orange;
+            border-radius: 10px;
+        }
+        
+        .join:hover {
+            color: #fff;
+            box-shadow: 0 0 10px;
+        }
+        
+        .sixth {
+            position: absolute;
+            left: 70%;
+            top: 25%;
+            width: 280px;
+            height: 400px;
+            background-color: black;
+            border-radius: 5px;
+            box-shadow: 0 0 10px black;
+            /* position: relative; */
+        }
+        
+        .section {
+            /* position: absolute; */
+            /* justify-items: center;
+            align-items: center; */
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            padding-left: 20px;
+            padding-top: 25px;
+        }
+        
+        .box,
+        .login {
+            width: 240px;
+            height: 35px;
+            border-radius: 8px;
+            background-color: whitesmoke;
+            color: orange;
+            font-size: 15px;
+        }
+        
+        .section input {
+            width: 240px;
+            height: 35px;
+            background-color: black;
+            border: none;
+            border-bottom: 1px solid orange;
+            padding-bottom: 5px;
+            color: #fff;
+        }
+        
+        .login {
+            background-color: orange;
+            color: black;
+        }
+        
+        .span {
+            padding-bottom: 0;
+        }
+        
+        .span1 {
+            padding-top: 0;
+        }
+        
+        .web {
+            margin-top: 100px;
+            width: 100%;
+            height: 400px;
+            text-align: center;
+        }
+        
+        .our {
+            font-size: 45px;
+            color: orange;
+        }
+        
+        .vision {
+            padding: 40px;
+            width: 100%;
+            font-family: serif;
+        }
+        
+        .vision p {
+            padding: 20px;
+            font-size: 20px;
+        }
+        
+        .service h1 {
+            font-size: 45px;
+            color: orange;
+        }
+        
+        .overlay1 {
+            width: 100%;
+            height: 100vh;
+            background-image: url(background.avif);
+            background-position: center;
+            background-size: cover;
+            text-align: center;
+        }
+        
+        .service {
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        
+        #i1 {
+            display: inline-flex;
+            transform: translateY(25%);
+        }
+        
+        #i1 figure {
+            width: 250px;
+            height: 400px;
+            margin: 20px;
+            border-radius: 10px;
+            color: #fff;
+            box-shadow: 0 0 10px;
+        }
+        
+        #i1 img {
+            width: 250px;
+            height: 150px;
+            object-fit: cover;
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+        }
+        
+        figure p {
+            padding: 10px;
+        }
+        
+        figcaption {
+            font-size: 25px;
+        }
+        
+        figure button {
+            width: 130px;
+            height: 30px;
+            background-color: orange;
+            border-radius: 12px;
+        }
+        
+        #p1 {
+            color: #fff;
+            padding: 60px;
+            padding-bottom: 0px;
+        }
+        
+        .design {
+            text-align: center;
+        }
+        
+        .design h1 {
+            font-size: 45px;
+            padding: 50px;
+            color: orange;
+        }
+        
+        .design img {
+            width: 400px;
+            height: 250px;
+        }
+        
+        .contacts {
+            text-align: center;
+        }
+        
+        .contacts h1 {
+            font-size: 45px;
+            color: orange;
+            padding: 100px;
+        }
+        
+        section {
+            width: 80%;
+            height: 80vh;
+            display: inline-flex;
+            transform: translateX(40px);
+        }
+        
+        article {
+            width: 250px;
+            height: 400px;
+            margin: 20px;
+            border: 1px solid black;
+            box-shadow: 0 0 10px black;
+            border-radius: 20px;
+            padding: 20px;
+        }
+        
+        article img {
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+            box-shadow: 0 0 10px black;
+        }
+        
+        footer {
+            display: inline-flex;
+            width: 100%;
+            height: 300px;
+            background-color: black;
+            color: #fff;
+        }
+        
+        footer div {
+            width: 250px;
+            margin: 20px;
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+        
+        footer button {
+            width: 200px;
+            height: 50px;
+            background-color: orange;
+            border-radius: 15px;
+        }
+        
+        ol {
+            list-style: none;
+        }
+        
+        ol li {
+            padding: 7px;
+        }
+        
+        footer h3 {
+            padding-bottom: 15px;
+        }
+        
+        .h3 {
+            padding-top: 10px;
+        }
+        
+        footer a {
+            text-decoration: none;
+            color: #fff;
+        }
+        
+        footer a:hover {
+            color: gray;
+        }
+        
+        .enroll:hover {
+            color: #fff;
+            box-shadow: 0 0 10px;
+        }
+        
+        #face {
+            width: 40px;
+            height: 40px;
+            color: #fff;
+            background-color: #1877f2;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            border-radius: 10px;
+            transform: translate(2px, -4px);
+        }
+        
+        .logo a {
+            margin: 30px;
+        }
+        
+        #twitter {
+            width: 40px;
+            height: 40px;
+            /* color: #fff; */
+            background-color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            border-radius: 10px;
+            transform: translate(2px, -4px);
+        }
+        
+        .fab.fa-twitter {
+            color: #1DA1F2;
+            font-size: 24px;
+            transition: 0.3s;
+        }
+        
+        .fab.fa-twitter:hover {
+            color: #0d8ddb;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="first">
+        <img src="sun.jpg" alt="">
+
+    </div>
+    <div class="second">
+        <div class="third">
+            <header>
+                <h1 class="hhh">PraRoz</h1>
+
+            </header>
+
+            <nav class="forth">
+
+                <a href="#" style="background-color: #fff; color: black;">
+                    <i class="fas fa-home fa-1x" style="color: #333; "></i>HOME</a>
+                <a href="#">ABOUT</a>
+                <a href="#">SERVICE</a>
+                <a href="#">DESIGN</a>
+                <a href="#">CONTACT</a>
+            </nav>
+
+
+            <div class="search">
+                <input type="text" placeholder="Type To Search....">
+                <button class="html">Search</button>
+            </div>
+
+
+
+
+        </div>
+        <div class="content">
+            <div class="fifth">
+                <header class="id">
+                    <h1 class="id1">
+                        Web Design &
+                    </h1>
+                    <h1 class="id2"> Development</h1>
+                    <h1 class="id3">Course</h1>
+                </header>
+                <p>Web Design is a specialisation of the Design strem.They also use HTML.</p>
+                <p>CSS,WYSIWYG editing software.mark up validators etc,..</p>
+                <p class="para">to create design element.</p>
+                <button class="join">JOIN US</button>
+
+            </div>
+
+        </div>
+        <div class="sixth">
+            <div class="section">
+                <button class="box"><b>Login Here</b></button> <br>
+
+                <input type="email" placeholder="Enter Email Here"><br>
+
+                <input type="password" placeholder="Enter Passward Here"><br>
+
+                <button class="login"><b>Login</b></button><br>
+
+                <span clsss="span">Don't have an account?</span><br>
+
+                <span id="span1">Sign up here </span> <br>
+
+                <span>Log in with</span>
+
+            </div>
+
+        </div>
+
+
+
+
+
+    </div>
+    <div class="web">
+        <h1 class="our">ABOUT OUR VISION</h1>
+        <div class=" vision">
+            <p class="p1">"Our Web Designing course teaches students how to create beautiful, responsive, and user-friendly websites. From understanding design principles to hands-on coding with HTML, CSS, and basic JavaScript, we help you turn ideas into fully functional
+                websites."
+            </p>
+
+            <p class="p2">"Our Web Designing course provides a complete journey into the world of modern website creation. Students will learn essential tools like HTML, CSS, and JavaScript along with key concepts such as layout design, responsive development, UX/UI
+                principles, and visual aesthetics. By the end of the course, learners will be able to design professional-grade websites that work seamlessly across all devices."</p>
+
+        </div>
+        <!-- <div class="image1">
+          <img src="design1.png" alt="">
+          <img src="design2.png" alt="">
+          <img src="design3.png" alt="">
+          <img src="design4 - Copy.png" alt="">
+
+        </div>
+ -->
+    </div>
+    <div class="overlay1">
+        <div class="service">
+            <h1>OUR SERVICE</h1>
+            <p id="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Et, porro maiores, sint maxime consequatur blanditiis nemo ad nihil esse, voluptatem illum saepe? Sed facere deserunt nemo eaque consequatur omnis dignissimos optio labore, dolorum doloremque
+                voluptas! Repellendus quisquam facilis eum hic!</p>
+            <div class="image1">
+                <div id="i1">
+                    <figure>
+                        <img src="uiux.avif" alt="">
+                        <figcaption style="color: orange;">UI/UX DESIGN</figcaption>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos necessitatibus eum culpa, natus nostrum quod vero autem nam accusantium enim ratione! Repellat libero illo est harum id repudiandae possimus nostrum.</p>
+                        <button>APPLY NOW</button>
+                    </figure>
+                    <figure>
+                        <img src="cms.png" alt="">
+                        <figcaption style="color: orange;">CMS DEVELOPMENT</figcaption>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos necessitatibus eum culpa, natus nostrum quod vero autem nam accusantium enim ratione! Repellat libero illo est harum id repudiandae possimus nostrum.</p>
+                        <button>APPLY NOW</button>
+                    </figure>
+                    <figure>
+                        <img src="fullstack.png" alt="">
+                        <figcaption style="color: orange;">FULLSTACK DEVELOPMENT</figcaption>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos necessitatibus eum culpa, natus nostrum quod vero autem nam accusantium enim ratione! Repellat libero illo est harum id repudiandae possimus nostrum.</p>
+                        <button>APPLY NOW</button>
+                    </figure>
+                    <figure>
+                        <img src="ecommerce.jpg" alt="">
+                        <figcaption style="color: orange;">E-COMMERCE DEVELOPMENT</figcaption>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos necessitatibus eum culpa, natus nostrum quod vero autem nam accusantium enim ratione! Repellat libero illo est harum id repudiandae possimus nostrum.</p>
+                        <button>APPLY NOW</button>
+                    </figure>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="design">
+        <h1>OUR DESIGNS</h1>
+        <div>
+            <img src="design2 - Copy.avif" alt="">
+            <img src="UI.jpg" alt="">
+            <img src="UIa.jpg" alt="">
+            <img src="UIb.jpg" alt="">
+            <img src="UIc.jpg" alt="">
+            <img src="UId.jpg" alt="">
+
+        </div>
+    </div>
+    <div class="contacts">
+        <h1>Here is Our Alumini's say about our Course</h1>
+        <section>
+            <article>
+                <img src="rev.jpg" alt="">
+                <h2>CJ KAIJER</h2>
+                <h3>SOFTWARE ENGINEER AT HYDHARABAD</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora beatae iure repudiandae inventore, sit architecto nobis doloribus possimus consequuntur quo nulla. Sapiente, minima debitis quo facere quia et laudantium aliquid?</p>
+
+
+            </article>
+            <article>
+                <img src="rev1.jpg" alt="">
+                <h2>CHARAN PALETI</h2>
+                <h3>BUSSINESS MAN AT BHIMAVARAM </h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora beatae iure repudiandae inventore, sit architecto nobis doloribus possimus consequuntur quo nulla. Sapiente, minima debitis quo facere quia et laudantium aliquid?</p>
+
+
+            </article>
+            <article>
+                <img src="rev4.jpg" alt="">
+                <h2>HARSHINI BHAI </h2>
+                <h3>MARKETTING AT PIDUGURALLA</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora beatae iure repudiandae inventore, sit architecto nobis doloribus possimus consequuntur quo nulla. Sapiente, minima debitis quo facere quia et laudantium aliquid?</p>
+
+
+            </article>
+            <article>
+                <img src="rev2.jpg" alt="">
+                <h2>KARTHIK SAIMPU</h2>
+                <h3>WEB DEVELOPER AT MUMBAI</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora beatae iure repudiandae inventore, sit architecto nobis doloribus possimus consequuntur quo nulla. Sapiente, minima debitis quo facere quia et laudantium aliquid?</p>
+
+
+            </article>
+        </section>
+    </div>
+    <footer>
+        <div>
+            <button class="enroll"><a href="#">ENROLL HERE</a></button>
+            <h3 class="h3">For Your Better and Bright Future</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam distinctio sed corporis nostrum aliquam quasi eaque adipisci nihil facere. Molestiae?</p>
+        </div>
+        <div>
+            <h3>MORE LINKS</h3>
+            <ol>
+                <li><a href="#">MY ACCOUNT</a></li>
+                <li><a href="#">MORE DETAILS</a></li>
+                <li><a href="#">MORE DESIGNS</a></li>
+                <li><a href="#">OUR PROJECTS</a></li>
+                <li><a href="#">TERMS AND CONDITION</a></li>
+
+            </ol>
+        </div>
+        <div>
+            <h3>CONTACT INFO</h3>
+            <span>KARTHIK SAIMPU</span><br>
+            <span>+91 7569198481</span>
+            <h4>karthiksaimpu8@gmail.com</h4>
+            <h4>Developed by KARTHIK SAIMPU</h4>
+
+
+
+        </div>
+        <div>
+            <h3>LOCATION</h3>
+            <span>INDIA</span>
+            <br>
+            <span>ANDHRA PRADESH</span>
+            <br>
+            <span>WEST GODHAVARI</span>
+            <br>
+            <span>BHIMAVARAM</span>
+            <br>
+            <span>@VISHNU INSTITUTE OF TECHNOLOGY</span>
+        </div>
+        <div>
+            <a href="https://www.instagram.com/yourprofile" target="_blank" class="insta">
+                <i class="fab fa-instagram" style="color:#E4405F; font-size: 34px;"></i>
+            </a>
+            <a href="https://www.facebook.com/YourPage" target="_blank">
+                <i class="fab fa-facebook-f" id="face"></i>
+            </a>
+            <a href="https://twitter.com/yourprofile" target="_blank">
+                <i class="fab fa-twitter" id="twitter"></i>
+            </a>
+
+            <a href="https://www.youtube.com/yourchannel" target="_blank">
+                <i class="fab fa-youtube fa-2x" style="color: red; font-size: 40px;"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/yourprofile" target="_blank">
+                <i class="fab fa-linkedin fa-2x" style="color: #0077b5; font-size: 40px;"></i>
+            </a>
+
+            <a href="https://t.me/yourusername" target="_blank">
+                <i class="fab fa-telegram fa-2x" style="color: #0088cc; font-size: 40px; transform: translateX(3px);"></i>
+            </a>
+
+
+
+
+
+        </div>
+
+
+    </footer>
+
+</body>
+
+</html>

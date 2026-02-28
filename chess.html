@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chess</title>
+    <style>
+        .parent{
+            width:800px;
+            height: 800px;
+            border:2px solid black;
+            margin: 0;
+            padding: 0;
+            
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+
+          transform: translateX(40%);
+        }
+        .c1{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color:black;
+        }
+        .c2{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-left: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c3{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c4{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c5{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-right: 100px;
+            background-color:black;
+        }
+        .c6{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c7{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c8{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c9{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color:black;
+        }
+        .c10{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c11{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c12{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c13{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-right: 100px;
+            background-color:black;
+        }
+        .c14{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c15{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c16{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c17{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-left: 100px;
+            background-color:black;
+        }
+        .c18{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c19{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c20{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c21{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-right: 100px;
+            background-color:black;
+        }
+        .c22{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c23{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c24{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c25{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color:black;
+        }
+        .c26{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c27{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c28{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-left: 100px;
+            background-color: black ;
+        }
+        .c29{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color:black;
+        }
+        .c30{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+           
+    
+            background-color: black ;
+        }
+        .c31{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+          
+            margin-right: 100px;
+            background-color: black ;
+        }
+        .c32{
+            width: 100px;
+            height: 100px;
+            margin: 0;
+            padding: 0;
+           
+            margin-right: 100px;
+            background-color: black ;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <p class="c1"></p>
+        <p class="c2"></p>
+
+        <p class="c3"></p>
+
+        <p class="c4"></p>
+
+        <p class="c5"></p>
+
+        <p class="c6"></p>
+        <p class="c7"></p>        
+        <p class="c8"></p>
+        <p class="c9"></p>
+        <p class="c10"></p>
+
+        <p class="c11"></p>
+
+        <p class="c12"></p>
+
+        <p class="c13"></p>
+
+        <p class="c14"></p>
+        <p class="c15"></p>        
+        <p class="c16"></p>
+        <p class="c17"></p>
+        <p class="c18"></p>
+
+        <p class="c19"></p>
+
+        <p class="c20"></p>
+
+        <p class="c21"></p>
+
+        <p class="c22"></p>
+        <p class="c23"></p>        
+        <p class="c24"></p>
+        <p class="c25"></p>
+        <p class="c26"></p>
+
+        <p class="c27"></p>
+
+        <p class="c28"></p>
+
+        <p class="c29"></p>
+
+        <p class="c30"></p>
+        <p class="c31"></p>        
+        <p class="c32"></p>
+
+
+
+
+
+    </div>
+</body>
+</html>

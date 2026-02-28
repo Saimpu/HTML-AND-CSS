@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width+device-width", initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+           display: flex;
+           /* flex-direction:; */
+           flex-direction:column;
+           /*flex-direction: column-reverse;*/
+           /* flex-direction: row-reverse; */
+             height: 800px;
+             width:700px;                                        
+             border:2px solid black;
+             /* flex-wrap: wrap; */
+           /*flex-wrap: wrap-reverse;*/
+            
+            /* justify-content:center;          flex-end,flex-start,row-end,row-start,space-between,space-around */
+            /* align-content:center;               flex-start,flex-end,center,space-between,space-around*/
+           } 
+        .new{
+            width: 100px;
+            height: 100px;
+        }
+        #c1{
+            background: red ;
+
+        }
+        #c2{
+            background: blue ;
+            
+        }
+        #c3{
+            background:green ;
+            
+        }
+    </style>
+
+</head>
+<body class="parent">
+    <div id="c1" class="new">one</div>
+    <div id="c2" class="new">two</div>
+    <div id="c3" class="new">three</div>
+    <div id="c1" class="new">one</div>
+    <div id="c2" class="new">two</div>
+    <div id="c3" class="new">three</div>
+    <div id="c1" class="new">one</div>
+    <div id="c2" class="new">two</div>
+    <div id="c3" class="new">three</div>
+    <div id="c1" class="new">one</div>
+    <div id="c2" class="new">two</div>
+    <div id="c3" class="new">three</div>
+    
+
+</body>
+</html>
